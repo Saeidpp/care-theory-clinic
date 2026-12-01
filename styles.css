@@ -290,3 +290,10 @@ footer{background:var(--black);color:#fff;padding:75px 0 25px}
     outline: 2px solid var(--clay);
     outline-offset: 5px;
 }
+.location-note {
+  color: #b8aa98;
+  font-size: 12px;
+  font-weight: 300;
+  letter-spacing: 0.2px;
+  opacity: 0.8;
+}
